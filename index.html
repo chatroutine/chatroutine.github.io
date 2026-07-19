@@ -135,7 +135,8 @@ header.nav.scrolled{border-color:var(--line);box-shadow:0 8px 30px -24px rgba(42
   transition:color .15s,background .15s;
 }
 .nav-links a:hover{color:var(--ink);background:var(--orange-soft)}
-.nav-cta{margin-left:8px;padding:10px 18px;font-size:.9rem}
+  .nav-cta{margin-left:8px;padding:10px 18px;font-size:.9rem;background:var(--orange);color:#fff}
+  .nav-cta:hover{background:var(--orange-deep);transform:translateY(-1px)}
 .nav-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
 .nav-toggle span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.25s}
 
@@ -514,11 +515,12 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
       <a href="#programs">프로그램</a>
       <a href="#books">도서</a>
       <a href="#record" style="color:var(--orange);font-weight:700">독자 기록장</a>
+      <a href="#feedback">후기</a>
       <a href="#student">학생 자료실</a>
       <a href="#media">미디어</a>
       <a href="#lectures">강의</a>
       <a href="#testimonials">추천사</a>
-      <a href="#enroll" class="btn btn-primary nav-cta">CHaT 시작하기</a>
+      <a href="#enroll" class="btn btn-primary nav-cta">CHaT 체험하기</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
   </div>
@@ -543,7 +545,7 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
         <p class="hero-kicker">Chunk · Havruta · ThinkWise</p>
         <p class="hero-sub">정답을 외우는 아이가 아니라,<br><b>스스로 질문하는 사람으로.</b></p>
         <div class="hero-cta">
-          <a href="#enroll" class="btn btn-primary btn-arrow">CHaT 루틴 시작하기</a>
+          <a href="#enroll" class="btn btn-primary btn-arrow">CHaT 루틴 체험하기</a>
           <a href="#about" class="btn btn-ghost">CHaT 알아보기</a>
           <a href="#testimonials" class="btn btn-ghost">현장의 목소리 듣기</a>
         </div>
@@ -633,8 +635,6 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
         <article class="tcard"><div class="stars">★★★★★</div><p class="tquote">고전은 특정 세대만의 책이 아닙니다. 아이에겐 상상력의 문, 청소년에겐 자아를 깨우는 질문, 어른에겐 삶을 돌아보는 거울이 됩니다. 세대를 잇는 인문학 대화의 장입니다.</p><div class="tperson"><div class="tavatar" style="background:var(--teal)">김</div><div><div class="nm">김기쁨</div><div class="rl">베이트호크마 독서연구원 · ㈜카라아이엔씨 / 카라플레이 대표</div></div></div></article>
         <article class="tcard"><div class="stars">★★★★★</div><p class="tquote">‘정말 네가 좋아하는 것’을 물으면 아이들은 생각해 본 적이 없다고 답합니다. CHaT는 ‘나는 어떤 사람인가?’라는 본질적 질문을 던질 기회를 선물합니다.</p><div class="tperson"><div class="tavatar" style="background:var(--ink)">김</div><div><div class="nm">김현정 <span style="font-weight:500;color:var(--ink-soft);font-size:.85em">미니린</span></div><div class="rl">고등학교 국어교사 · 뉴아티 북클럽 리더(노르웨이)</div></div></div></article>
         <article class="tcard"><div class="stars">★★★★★</div><p class="tquote">질문은 배움의 시작이고, 성장은 좋은 질문에서 출발합니다. 읽기와 사유, 대화와 성찰이 자연스럽게 연결되는 귀한 안내서입니다.</p><div class="tperson"><div class="tavatar" style="background:var(--orange)">최</div><div><div class="nm">최선경</div><div class="rl">고래학교 교장 · 작가</div></div></div></article>
-        <article class="tcard"><div class="stars">★★★★★</div><p class="tquote">사람을 성장시키는 것은 지식이 아니라 깊은 성찰과 올바른 질문입니다. 청소년이 인문고전을 통해 자신과 이웃, 삶의 의미를 돌아보게 하는 귀한 배움입니다.</p><div class="tperson"><div class="tavatar" style="background:var(--teal)">봉</div><div><div class="nm">봉재환</div><div class="rl">백선교회 담임목사</div></div></div></article>
-        <article class="tcard"><div class="stars">★★★★★</div><p class="tquote">고전을 만나 생각의 지평을 열고, 위인들의 명언을 가슴에 새기며, 컬러링으로 그 여운까지 간직하게 하는 귀한 배움입니다.</p><div class="tperson"><div class="tavatar" style="background:var(--purple)">양</div><div><div class="nm">양미옥</div><div class="rl">백선교회 교육목사</div></div></div></article>
       </div>
 
       <!-- 학교 선생님 -->
@@ -678,8 +678,43 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
   </div>
 </section>
 
+<!-- ============ FEEDBACK / 후기·활동 아카이브 ============ -->
+<section class="section" id="feedback">
+  <div class="wrap reveal">
+    <span class="eyebrow">Feedback &amp; Archive</span>
+    <h2 class="sec-title">학생들이 직접 남긴 이야기.</h2>
+    <p class="sec-lead">수업을 함께한 학생들의 후기와 활동 기록을 모았습니다. CHaT가 교실에서 어떻게 살아 움직이는지, 그들의 목소리로 확인해 보세요.</p>
+    <div class="sr-grid" style="margin-top:32px">
+      <div class="sr-card">
+        <span class="sr-card-type">📝 수업 활동 · 후기</span>
+        <h4>학년말·학기말 수업 활동 모음</h4>
+        <p>선생님 사용 설명서(Teacher User's Manual) 작성, 피드백, 학년초 자기 사용 설명서(Self Manual) 활동 기록.</p>
+        <div class="sr-card-btns">
+          <a href="https://m.blog.naver.com/mjsecondhand/221461702148" target="_blank" rel="noopener" class="sr-btn sr-btn-dl">🔗 블로그에서 보기</a>
+        </div>
+      </div>
+      <div class="sr-card">
+        <span class="sr-card-type">📝 후기 · 준비 중</span>
+        <h4>학생 후기 모음 (추가 예정)</h4>
+        <p>학생들이 남긴 다양한 후기와 활동 결과물 링크를 계속 모아 이곳에 담을 예정입니다.</p>
+        <div class="sr-card-btns">
+          <span class="sr-btn sr-btn-soon">🔗 링크 추가 예정</span>
+        </div>
+      </div>
+      <div class="sr-card">
+        <span class="sr-card-type">📝 후기 · 준비 중</span>
+        <h4>수업 활동 아카이브 (추가 예정)</h4>
+        <p>여러 수업에서 나온 학생 활동 기록과 피드백 링크를 정리해 나갑니다.</p>
+        <div class="sr-card-btns">
+          <span class="sr-btn sr-btn-soon">🔗 링크 추가 예정</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ ABOUT / ROUTINE ============ -->
-<section class="section" id="about">
+<section class="section section-alt" id="about">
   <div class="wrap reveal">
     <span class="eyebrow"><span class="keep-case">CHaT</span>란 무엇인가</span>
     <h2 class="sec-title">하나의 학습법이 아니라, 생각이 자라는 루틴.</h2>
@@ -729,7 +764,7 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
         <span class="course-badge badge-now">1기 모집 중</span>
         <span class="course-step">STEP 1 · 기본과정</span>
         <h3>4주 체험</h3>
-        <p>Chunk → Havruta → ThinkWise → Action. CHaT 루틴을 직접 해보며 나만의 한 장을 완성합니다.</p>
+        <p>Chunk → Havruta → ThinkWise → Reflection → Action. CHaT 루틴을 직접 해보며 나만의 한 장을 완성합니다.</p>
       </div>
       <div class="course-card">
         <span class="course-badge badge-soon">준비 중</span>
@@ -758,9 +793,9 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
         </ul>
       </div>
       <div class="enroll-cta">
-        <a href="#" class="btn btn-primary btn-arrow" style="font-size:1.05rem;padding:16px 26px">CHaT 루틴 1기 신청하기</a>
-        <a href="#" class="btn btn-ghost">이미 신청하셨나요? 결과물 제출 →</a>
-        <p class="enroll-note">※ 신청 폼은 준비 중입니다. 곧 연결됩니다.</p>
+        <a href="https://forms.gle/sYbaRAFYb4zJUQrr5" target="_blank" rel="noopener" class="btn btn-primary btn-arrow" style="font-size:1.05rem;padding:16px 26px">CHaT 활동 기록하기</a>
+        <a href="#record" class="btn btn-ghost">도서별 기록장 둘러보기 →</a>
+        <p class="enroll-note">※ 활동을 마친 뒤 Google 설문으로 기록을 남기면 사본을 이메일로 받을 수 있어요.</p>
       </div>
     </div>
   </div>
@@ -794,15 +829,18 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
 <!-- ============ READER'S RECORD (독자 기록장) ============ -->
 <section class="section section-alt" id="record">
   <div class="wrap reveal">
-    <span class="eyebrow keep-case">Reader's Record · 독자 기록장</span>
-    <h2 class="sec-title">책을 읽고, 나의 생각을 기록하세요.</h2>
-    <p class="sec-lead">책을 읽으며 떠오른 질문과 생각을 CHaT 루틴에 따라 기록해 보세요. 읽는 데서 그치지 않고, 나의 기록으로 남습니다.</p>
+    <span class="eyebrow keep-case">CHaT Activity · CHaT 활동 체험</span>
+    <h2 class="sec-title">CHaT 활동 체험 기록하기.</h2>
+    <p class="sec-lead">CHaT 루틴으로 읽고, 질문하고, 기록해 보세요. 정해진 책으로 시작해도 좋고, 내가 고른 나만의 텍스트로 해도 좋습니다. 읽는 데서 그치지 않고, 나의 기록으로 남습니다.</p>
 
     <div class="rec-intro">
       <p>활동을 마친 뒤 Google 설문으로 답변을 제출하면 <b>작성한 기록의 사본을 자신의 이메일로 받을 수 있습니다.</b></p>
       <p>제출한 기록은 개인 독서 기록, 수업 활동 기록 또는 성장 포트폴리오로 활용할 수 있습니다. 책과 활동에 대한 의견도 선택적으로 남길 수 있으며, 해당 의견은 향후 책과 교육 자료를 발전시키는 데 참고됩니다.</p>
       <p class="auto">※ 이 참여 프로그램은 자동으로 운영되며, 제출된 답변에 대한 개별 첨삭이나 작가의 회신은 제공되지 않습니다.</p>
     </div>
+
+    <h3 style="font-size:1.15rem;font-weight:800;margin:38px 0 4px;color:var(--teal)">📚 PART 1 · 책을 읽고 CHaT 활동 기록하기</h3>
+    <p style="color:var(--ink-soft);font-size:.95rem;margin-bottom:20px">CHaT 루틴 도서를 읽고, 책 속 활동을 따라 기록해 보세요.</p>
 
     <div class="rec-grid">
 
@@ -816,7 +854,7 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
             <p class="sub">나를 깨우는 여섯 고전<br>인문고전 질문 · 하브루타 기록</p>
           </div>
         </div>
-        <a class="rec-btn" href="https://forms.gle/sYbaRAFYb4zJUQrr5" target="_blank" rel="noopener">나의 기록 남기기 →</a>
+        <a class="rec-btn" href="https://forms.gle/sYbaRAFYb4zJUQrr5" target="_blank" rel="noopener">기록 남기고 이메일로 사본 받기 →</a>
       </div>
 
       <!-- 영어 명언 60 -->
@@ -880,15 +918,26 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
       </div>
 
     </div>
+
+    <h3 style="font-size:1.15rem;font-weight:800;margin:44px 0 4px;color:var(--purple)">✨ PART 2 · 나만의 텍스트로 CHaT 하기</h3>
+    <p style="color:var(--ink-soft);font-size:.95rem;margin-bottom:20px">내가 직접 고른 텍스트로 CHaT 루틴을 해보세요. 책 한 구절, 영화 한 장면, 그림 한 점, 노래 한 곡, 오늘 겪은 일까지 — 무엇이든 나의 텍스트가 됩니다.</p>
+    <div class="rec-grid" style="grid-template-columns:repeat(4,1fr)">
+      <div class="rec-card"><div class="rec-top"><div style="font-size:2rem">📖</div><div><h4>책 · 글귀</h4><p class="sub">마음에 남은 한 구절로</p></div></div></div>
+      <div class="rec-card"><div class="rec-top"><div style="font-size:2rem">🎬</div><div><h4>영화 · 영상</h4><p class="sub">인상 깊은 한 장면으로</p></div></div></div>
+      <div class="rec-card"><div class="rec-top"><div style="font-size:2rem">🎨</div><div><h4>그림 · 사진</h4><p class="sub">눈에 담긴 한 이미지로</p></div></div></div>
+      <div class="rec-card"><div class="rec-top"><div style="font-size:2rem">🎵</div><div><h4>노래 · 일상</h4><p class="sub">한 곡, 혹은 오늘 하루로</p></div></div></div>
+    </div>
+    <div style="text-align:center;margin-top:24px">
+      <a class="rec-btn" href="https://forms.gle/xAB3e4GQHStKkmMG6" target="_blank" rel="noopener" style="display:inline-block;padding:14px 32px">나만의 텍스트로 기록하기 →</a>
+      <p style="color:var(--ink-soft);font-size:.85rem;margin-top:10px">내가 고른 텍스트로 CHaT 루틴을 기록하고, 사본을 이메일로 받아요.</p>
+    </div>
   </div>
 </section>
-
-<!-- ============ RESOURCES ============ -->
 <!-- ============ STUDENT RESOURCES ============ -->
 <section class="section" id="student">
   <div class="wrap reveal">
     <span class="eyebrow">For Students</span>
-    <h2 class="sec-title">영어 공부, 여기서 시작하세요.</h2>
+    <h2 class="sec-title">즐기는 영어 공부.</h2>
     <p class="sec-lead">문법송·강의 영상·명언 낭독·다운로드 자료까지. 영어를 배우고 싶은 누구에게나 열려 있습니다.</p>
 
     <!-- 탭 메뉴 -->
@@ -905,16 +954,16 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
     <div class="sr-panel active" id="sr-bisang">
       <p style="color:var(--ink-soft);font-size:.92rem;margin-bottom:18px">▶ 버튼을 클릭하면 유튜브 영상으로 연결됩니다. 각 단원에 해당하는 문법·본문 설명 영상이에요.</p>
       <div class="sr-unit-list">
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 1</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 2</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 3</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 4</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 5</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 6</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 7</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
-        <div class="sr-unit"><div class="sr-unit-num">Lesson 8</div><h5>링크 추가 예정</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">본문 (준비중)</span></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 1</div><h5>관계대명사 what · 관계부사</h5><div class="sr-unit-btns"><a href="https://youtu.be/byDrEnsuegs" target="_blank" rel="noopener" class="sr-unit-btn">관계대명사 what</a><a href="https://youtu.be/5gRdcBUZyRA" target="_blank" rel="noopener" class="sr-unit-btn">관계부사</a></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 2</div><h5>to부정사 의미상 주어 · 현재완료진행형</h5><div class="sr-unit-btns"><a href="https://youtu.be/A58W8rHvgSg" target="_blank" rel="noopener" class="sr-unit-btn">의미상 주어</a><a href="https://youtu.be/u3o5jLdg5qI" target="_blank" rel="noopener" class="sr-unit-btn">현재완료진행</a></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 3</div><h5>명사절 접속사 if · 과거완료</h5><div class="sr-unit-btns"><a href="https://youtu.be/kjahwsouW6c" target="_blank" rel="noopener" class="sr-unit-btn">명사절 if</a><a href="https://youtu.be/0Cgy09mbEAo" target="_blank" rel="noopener" class="sr-unit-btn">과거완료</a></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 4</div><h5>분사구(후치수식) · 가목적어 it~to부정사</h5><div class="sr-unit-btns"><a href="https://youtu.be/e-Ho8khKaVM" target="_blank" rel="noopener" class="sr-unit-btn">분사구 수식</a><a href="https://youtu.be/uVQbYkP58lY" target="_blank" rel="noopener" class="sr-unit-btn">가목적어 it</a></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 5</div><h5>분사구문 · so that ~ can</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">문법 (준비중)</span></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 6</div><h5>It~that 강조 · have+목적어+p.p.</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">문법 (준비중)</span></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 7</div><h5>접속사 as · 수의 일치</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">문법 (준비중)</span></div></div>
+        <div class="sr-unit"><div class="sr-unit-num">Lesson 8</div><h5>가정법 과거 · with+명사+분사</h5><div class="sr-unit-btns"><span class="sr-unit-btn na">문법 (준비중)</span><span class="sr-unit-btn na">문법 (준비중)</span></div></div>
       </div>
-      <p style="margin-top:20px;font-size:.85rem;color:var(--ink-soft)">※ 단원 제목과 유튜브 링크가 준비되면 채워 넣겠습니다. 각 단원 유튜브 주소를 알려주시면 바로 연결해 드립니다.</p>
+      <p style="margin-top:20px;font-size:.85rem;color:var(--ink-soft)">※ Lesson 1~4는 문법 설명 영상이 연결되어 있습니다. Lesson 5~8은 영상 링크가 준비되면 채워 넣겠습니다. (본문 설명 영상 주소도 주시면 칸을 나눠 추가할 수 있어요.)</p>
     </div>
 
     <!-- 패널 2: 문법송·인성교육송 -->
@@ -923,26 +972,59 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
       <div class="sr-grid">
         <div class="sr-card">
           <span class="sr-card-type">🎵 문법송</span>
-          <h4>문법 패러디송 모아보기</h4>
-          <p>be동사·일반동사·시제·조동사 등 60여 곡. 따라 부르다 보면 문법이 저절로!</p>
+          <h4>관계대명사송 재생목록</h4>
+          <p>관계대명사송과 가사 설명 영상을 재생목록으로. 따라 부르며 문법을 익혀요.</p>
           <div class="sr-card-btns">
-            <a href="https://www.youtube.com/@LeeSunSunnyTV" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 유튜브에서 보기</a>
+            <a href="https://www.youtube.com/playlist?list=PL-O4nHCyctFQnl-kHyq48PI3zLUddnjcP" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 재생목록 보기</a>
+          </div>
+        </div>
+        <div class="sr-card">
+          <span class="sr-card-type">🎵 문법송</span>
+          <h4>5형식송 · 5형식 예문송</h4>
+          <p>문장의 5형식을 노래로! 예문송까지 함께 들으면 확실하게 익혀져요.</p>
+          <div class="sr-card-btns">
+            <a href="https://youtu.be/Vk7RUQi5t1Q" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 5형식송</a>
+            <a href="https://youtu.be/Uz8QmtSAqqQ" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 예문송</a>
+          </div>
+        </div>
+        <div class="sr-card">
+          <span class="sr-card-type">🎵 문법송</span>
+          <h4>현재완료송</h4>
+          <p>헷갈리는 현재완료, 노래 한 곡으로 정리해요.</p>
+          <div class="sr-card-btns">
+            <a href="https://youtu.be/x4Mz5x6KWDE" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 현재완료송</a>
+          </div>
+        </div>
+        <div class="sr-card">
+          <span class="sr-card-type">🎵 문법송</span>
+          <h4>분사구문송</h4>
+          <p>분사구문의 원리를 리듬에 실어 쉽게 기억해요.</p>
+          <div class="sr-card-btns">
+            <a href="https://youtu.be/u_RajXyxPNE" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 분사구문송</a>
+          </div>
+        </div>
+        <div class="sr-card">
+          <span class="sr-card-type">🎵 문법송</span>
+          <h4>가정법송</h4>
+          <p>가정법 과거, 노래로 들으면 어렵지 않아요.</p>
+          <div class="sr-card-btns">
+            <a href="https://youtu.be/sabdWZZPO6k" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 가정법송</a>
           </div>
         </div>
         <div class="sr-card">
           <span class="sr-card-type">🎵 인성교육송</span>
-          <h4>인성교육 패러디송</h4>
-          <p>존중·배려·책임감 등 인성 가치를 노래로. 영어와 인성을 동시에!</p>
+          <h4>I-Message 송</h4>
+          <p>효과적인 의사소통 기술을 노래로. 영어와 인성을 동시에 배워요.</p>
           <div class="sr-card-btns">
-            <a href="https://www.youtube.com/@LeeSunSunnyTV" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 유튜브에서 보기</a>
+            <a href="https://youtu.be/KelqcHoeDyg" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ I-Message 송</a>
           </div>
         </div>
         <div class="sr-card">
-          <span class="sr-card-type">📋 재생목록</span>
-          <h4>문법송 전체 재생목록</h4>
-          <p>처음부터 끝까지 자동재생으로 들으며 문법을 정리해 보세요.</p>
+          <span class="sr-card-type">📋 전체 채널</span>
+          <h4>더 많은 문법송 보기</h4>
+          <p>60여 곡의 문법·인성 패러디송이 유튜브 채널에 모두 있어요.</p>
           <div class="sr-card-btns">
-            <a href="https://www.youtube.com/@LeeSunSunnyTV" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 재생목록 보기</a>
+            <a href="https://www.youtube.com/@LeeSunSunnyTV" target="_blank" rel="noopener" class="sr-btn sr-btn-yt">▶ 채널 전체 보기</a>
           </div>
         </div>
       </div>
@@ -1047,10 +1129,10 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
       <div class="sr-grid">
         <div class="sr-card">
           <span class="sr-card-type">📥 문법 자료</span>
-          <h4>불규칙 동사 변화표</h4>
-          <p>중학교 영어에 꼭 나오는 불규칙 동사를 한 장에 정리. 출력해서 벽에 붙여 두세요!</p>
+          <h4>150개 불규칙 동사 변화표</h4>
+          <p>불규칙 동사 변화표 PDF와 연습·자가테스트용 동영상(뜻 포함)을 블로그에서 받으세요.</p>
           <div class="sr-card-btns">
-            <span class="sr-btn sr-btn-soon">📥 준비 중</span>
+            <a href="https://blog.naver.com/mjsecondhand/222008554591" target="_blank" rel="noopener" class="sr-btn sr-btn-dl">🔗 블로그에서 받기</a>
           </div>
         </div>
         <div class="sr-card">
