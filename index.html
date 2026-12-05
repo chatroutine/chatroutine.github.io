@@ -6,18 +6,6 @@
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20viewBox%3D%220%200%2064%2064%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%23FBF7EF%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%23ff7315%22%20stroke-width%3D%222.5%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2237.3%22%20text-anchor%3D%22middle%22%20font-family%3D%22Pretendard%2C%20sans-serif%22%20font-size%3D%2216%22%20font-weight%3D%22800%22%20letter-spacing%3D%22-1%22%3E%3Ctspan%20fill%3D%22%23ff7315%22%3EC%3C%2Ftspan%3E%3Ctspan%20fill%3D%22%23147F7B%22%3EH%3C%2Ftspan%3E%3Ctspan%20fill%3D%22%232A2521%22%3Ea%3C%2Ftspan%3E%3Ctspan%20fill%3D%22%235f00a0%22%3ET%3C%2Ftspan%3E%3C%2Ftext%3E%3Ctext%20x%3D%2232%22%20y%3D%2243.3%22%20text-anchor%3D%22middle%22%20font-family%3D%22Pretendard%2C%20sans-serif%22%20font-size%3D%225.5%22%20font-weight%3D%22700%22%20letter-spacing%3D%221.2%22%20fill%3D%22%232A2521%22%20fill-opacity%3D%220.6%22%3ERoutine%3C%2Ftext%3E%3C%2Fsvg%3E" />
 <title>CHaT · 생각을 열고, 삶을 혁신하다 | Chunk · Havruta · ThinkWise</title>
 
-<!-- ▼▼ Google Analytics (GA4) · 자리만 마련 ▼▼
-     사용법: analytics.google.com 에서 측정 ID(G-...)를 발급받은 뒤
-     아래 G-XXXXXXXXXX 두 곳을 바꾸고, 이 줄 위의 <!-- 와 맨 아래 --> 를 지우세요.
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
-</script>
-▲▲ GA4 끝 ▲▲ -->
-
 <meta name="description" content="CHaT는 Chunk(청크) · Havruta(하브루타) · ThinkWise(디지털 마인드맵)를 융합한 교육 프레임워크입니다. 읽고, 질문하고, 생각을 시각화하고, 대화로 사고를 확장하고, 배움을 실천으로 잇는 학습 루틴." />
 <meta property="og:title" content="CHaT — 생각을 열고, 삶을 혁신하다" />
 <meta property="og:description" content="정답을 외우는 아이가 아니라, 스스로 질문하는 사람으로. Chunk · Havruta · ThinkWise 교육 브랜드 공식 플랫폼." />
@@ -258,6 +246,15 @@ header.nav.scrolled{border-color:var(--line);box-shadow:0 8px 30px -24px rgba(42
 .book .buy{display:block;margin-top:10px;font-size:.84rem;font-weight:700;color:var(--orange)}
 .book:hover .buy{text-decoration:underline}
 img.cover{object-fit:cover;background:var(--cream-deep)}
+.colorlink{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:var(--paper);
+  border:1px solid var(--line);border-left:5px solid var(--purple);border-radius:var(--radius);
+  padding:22px 26px;margin-top:22px}
+.colorlink .ic{font-size:1.7rem;flex:0 0 auto}
+.colorlink-txt{flex:1 1 320px;min-width:0}
+.colorlink-txt h4{font-size:1.02rem;font-weight:800;margin-bottom:5px}
+.colorlink-txt p{font-size:.88rem;color:var(--ink-soft);line-height:1.65}
+.colorlink-btns{display:flex;gap:8px;flex-wrap:wrap}
+.colorlink-btns .btn{padding:11px 18px;font-size:.88rem}
 .stores-wrap{text-align:center}
 .stores-label{font-weight:700;color:var(--ink-soft);font-size:.92rem;margin-top:36px;letter-spacing:.02em}
 .stores{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
@@ -332,6 +329,17 @@ img.cover{object-fit:cover;background:var(--cream-deep)}
 .newsletter .lab span{display:block;font-size:.85rem;color:var(--ink-soft);font-weight:500}
 
 /* ============ LECTURES ============ */
+.up-list{display:grid;gap:14px;margin-top:20px}
+.up-item{display:grid;grid-template-columns:196px 1fr;gap:22px;align-items:start;
+  background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--orange);
+  border-radius:16px;padding:22px 26px;box-shadow:var(--shadow-sm)}
+.up-when{font-weight:800;font-size:.98rem;color:var(--orange-deep);line-height:1.55}
+.up-when span{display:block;font-size:.82rem;font-weight:700;color:var(--ink-soft)}
+.up-body h4{font-size:1.06rem;font-weight:800;line-height:1.45;margin-bottom:7px}
+.up-body p{font-size:.9rem;color:var(--ink-soft);line-height:1.65}
+.up-body a{display:inline-block;margin-top:9px;font-weight:700;font-size:.9rem;color:var(--orange)}
+.up-body a:hover{text-decoration:underline}
+@media(max-width:760px){.up-item{grid-template-columns:1fr;gap:8px;padding:18px 20px}}
 .lect-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:38px;margin-top:42px;align-items:center}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font-size:.9rem;font-weight:600}
@@ -350,6 +358,9 @@ img.cover{object-fit:cover;background:var(--cream-deep)}
 .b-res{background:var(--purple-soft);color:var(--purple)}
 .b-act{background:var(--yellow-soft);color:var(--yellow-deep)}
 .news-item .t{font-weight:600;font-size:1rem}
+.news-item a.t{color:inherit;flex:1 1 auto}
+.news-item a.t:hover{color:var(--orange-deep);text-decoration:underline;
+  text-decoration-color:var(--orange-soft);text-underline-offset:3px}
 
 /* ============ COMMUNITY / CONTACT ============ */
 .community{background:linear-gradient(135deg,var(--yellow-soft),var(--purple-soft));border-radius:24px;padding:48px 40px;text-align:center;margin-top:42px}
@@ -615,7 +626,7 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
     <p class="sec-lead">교육전문가, 교수, 교장, 교감, 수석교사, 교사, 원어민 교사, 그리고 학생까지. CHaT는 홍보가 아닌 현장의 신뢰로 자라났습니다.</p>
 
     <div class="ttabs" id="ttabs">
-      <button class="ttab active" data-cat="expert">전문가 추천<span class="cnt">14</span></button>
+      <button class="ttab active" data-cat="expert">전문가 추천<span class="cnt">12</span></button>
       <button class="ttab" data-cat="teacher">학교 선생님<span class="cnt">8</span></button>
       <button class="ttab" data-cat="student">학생 추천<span class="cnt">13</span></button>
     </div>
@@ -757,7 +768,7 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
   <div class="wrap reveal">
     <span class="eyebrow">Course</span>
     <h2 class="sec-title">CHaT 루틴, 직접 체험하기.</h2>
-    <p class="sec-lead">읽고(Chunk)·질문하고(Havruta)·구조화하고(ThinkWise)·삶으로 실천하기(Action). 4주 자가진행 과정으로 CHaT를 몸에 익히고, 원하는 만큼 더 깊이 나아갑니다.</p>
+    <p class="sec-lead">읽고(Chunk)·질문하고(Havruta)·구조화하고(ThinkWise)·돌아보고(Reflection)·삶으로 실천하기(Action). 4주 자가진행 과정으로 CHaT를 몸에 익히고, 원하는 만큼 더 깊이 나아갑니다.</p>
 
     <div class="grid g3" style="margin-top:34px">
       <div class="course-card">
@@ -806,12 +817,24 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
     <h2 class="sec-title">읽고, 색칠하고, 질문하는 책들.</h2>
     <p class="sec-lead">38년의 교실이 한 권 한 권에 담겨 있습니다. 어떤 책이든 펼치는 순간, CHaT 루틴이 시작됩니다.</p>
     <div class="books">
+      <a class="book" href="https://www.yes24.com/product/goods/198006913" target="_blank" rel="noopener"><div class="cover" style="background:var(--purple)">성경</div><div class="meta"><span class="s">성경</span><h4>CHaT 루틴 성경 컬러링북</h4><span class="st">초등 저학년 / 3·4학년 / 고학년·성인판</span><span class="buy">구매하기 →</span></div></a>
       <a class="book" href="https://www.yes24.com/product/goods/154230453" target="_blank" rel="noopener"><img class="cover" src="cover-chat-routine.jpg" alt="CHaT 루틴이 답이다 표지" loading="lazy"><div class="meta"><span class="s">루틴</span><h4>CHaT 루틴이 답이다</h4><span class="st">출간</span><span class="buy">구매하기 →</span></div></a>
       <a class="book" href="https://www.yes24.com/product/author/226459" target="_blank" rel="noopener"><img class="cover" src="cover-inmunhak.jpg" alt="질문하는 인문학 표지" loading="lazy"><div class="meta"><span class="s">인문</span><h4>질문하는 인문학</h4><span class="st">출간</span><span class="buy">구매하기 →</span></div></a>
       <a class="book" href="https://www.yes24.com/product/goods/169460198" target="_blank" rel="noopener"><img class="cover" src="cover-english60.jpg" alt="CHaT 루틴 영어 명언 60개 컬러링북 표지" loading="lazy"><div class="meta"><span class="s">영어명언</span><h4>CHaT 루틴 영어 명언 60개 컬러링북 &amp; WORKBOOK 합본</h4><span class="st">출간</span><span class="buy">구매하기 →</span></div></a>
       <a class="book" href="https://www.yes24.com/product/goods/169460368" target="_blank" rel="noopener"><img class="cover" src="cover-sel31.jpg" alt="SEL 31 사회정서학습 컬러링북 표지" loading="lazy"><div class="meta"><span class="s">SEL</span><h4>SEL 31 CHaT 루틴 사회정서학습 컬러링북</h4><span class="st">출간</span><span class="buy">구매하기 →</span></div></a>
       <a class="book" href="https://www.yes24.com/product/goods/183874206" target="_blank" rel="noopener"><img class="cover" src="cover-sdgs.jpg" alt="CHaT 루틴 SDGs 영어 명언 컬러링북 표지" loading="lazy"><div class="meta"><span class="s">SDGs</span><h4>CHaT 루틴 SDGs 영어 명언 컬러링북</h4><span class="st">출간</span><span class="buy">구매하기 →</span></div></a>
       <a class="book" href="https://www.yes24.com/product/goods/176194585" target="_blank" rel="noopener"><img class="cover" src="cover-maum.jpg" alt="CHaT 루틴 마음 색칠하기 컬러링북 표지" loading="lazy"><div class="meta"><span class="s">마음</span><h4>CHaT 루틴 마음 색칠하기 컬러링북</h4><span class="st">출간</span><span class="buy">구매하기 →</span></div></a>
+    </div>
+    <div class="colorlink">
+      <div class="ic">🖍️</div>
+      <div class="colorlink-txt">
+        <h4>《CHaT 루틴 성경 컬러링북》 디지털 색칠판 체험</h4>
+        <p>책에 실린 그림을 태블릿·PC에서 바로 색칠하는 미리보기입니다. 구약 1편·신약 1편이 열리고, 책에 적힌 암호를 넣으면 시작됩니다.</p>
+      </div>
+      <div class="colorlink-btns">
+        <a class="btn btn-ghost" href="color-low.html" target="_blank" rel="noopener">초등 저학년판 →</a>
+        <a class="btn btn-primary" href="color-adult.html" target="_blank" rel="noopener">고학년·성인판 →</a>
+      </div>
     </div>
     <div class="stores-wrap">
       <p class="stores-label">온라인 서점에서 만나기</p>
@@ -1138,7 +1161,7 @@ footer h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;opacity
         <div class="sr-card">
           <span class="sr-card-type">📥 활동지</span>
           <h4>CHaT 루틴 영어 명언 활동지</h4>
-          <p>끊어 읽기(Chunk) → 질문 만들기(Havruta) → 마인드맵(ThinkWise) 3단계 활동지.</p>
+          <p>끊어 읽기(Chunk) → 질문 만들기(Havruta) → 마인드맵(ThinkWise), 세 단계로 구성한 활동지.</p>
           <div class="sr-card-btns">
             <span class="sr-btn sr-btn-soon">📥 준비 중</span>
           </div>
@@ -1219,11 +1242,31 @@ function srTab(btn, panelId) {
       </div>
     </div>
 
+    <h3 class="creds-title">앞으로 할 연수 · 강연</h3>
+    <div class="up-list">
+      <article class="up-item">
+        <div class="up-when">2026.12.12 (토)<span>오후 3시 30분</span></div>
+        <div class="up-body">
+          <h4>씽크와이즈 10주년 유저컨퍼런스 · 사례발표</h4>
+          <p>한양대학교(서울) 백남학술정보관 6층 국제회의실 — 분야별 사례발표 두 번째 순서로 섭니다.</p>
+          <a href="https://www.thinkwise.co.kr/bbs/board.php?bo_table=notice&amp;wr_id=19498" target="_blank" rel="noopener">행사 안내 보기 →</a>
+        </div>
+      </article>
+      <article class="up-item">
+        <div class="up-when">2027.01.20 (수)~21 (목)<span>15시간 · 1학점</span></div>
+        <div class="up-body">
+          <h4>한국교총 종합교육연수원 동계 직무연수 「질문이 살아나는 교실, CHaT 루틴 5단계 실천 워크숍」</h4>
+          <p>한국교총 2층 연수실 · 선착순 30명 · 신청 마감 2027.01.04</p>
+          <a href="https://www.kftaedu.or.kr/html/usr/lecture/lecture_view.asp?cflag=1&amp;idx=1359" target="_blank" rel="noopener">수강 신청 바로가기 →</a>
+        </div>
+      </article>
+    </div>
+
     <h3 class="creds-title">강사 이력 · 자격 · 수상</h3>
     <div class="creds">
       <div class="cred"><h4>자격</h4><ul><li>하브루타 지도사 1급</li><li>디지털 튜터 1급</li><li>AI-POT 2급</li><li>ThinkWise 마인드맵 강사</li></ul></div>
       <div class="cred"><h4 style="color:var(--yellow-deep)">수상 · 실적</h4><ul><li>제1회 디지털 마인드맵 페스티벌 대상</li><li>POD 도서 약 30종 출간 (부크크)</li><li>경기도 공식 SEL 모델을 CHaT 루틴으로 재구성 — 《SEL 31》</li></ul></div>
-      <div class="cred"><h4 style="color:var(--teal)">강의 · 연수</h4><ul><li>지식샘터 강사 · 직무연수</li><li>연구년 결과 발표 (2025.12)</li><li>교실백점 강연 (2026.07)</li><li>코엑스 강연 2024 · 2025 · 2026(예정)</li></ul></div>
+      <div class="cred"><h4 style="color:var(--teal)">최근 연수 · 강의 이력</h4><ul><li>지식샘터 강사 · 직무연수</li><li>교실백점 강연 (2026.07)</li><li>연구년 결과 발표 (2025.12)</li><li>코엑스 강연 2024 · 2025</li><li>교육청·학교 출강 (제주교육청 등)</li></ul></div>
     </div>
   </div>
 </section>
@@ -1234,12 +1277,11 @@ function srTab(btn, panelId) {
     <span class="eyebrow">News</span>
     <h2 class="sec-title">최신 소식.</h2>
     <div class="news-list">
-      <div class="news-item"><span class="date">2026.07</span><span class="badge b-res">자료</span><span class="t">《질문하는 인문학》 SERIES 1 독자 기록장 오픈 — 구글 설문으로 나의 기록을 남기고 사본 받기</span></div>
-      <div class="news-item"><span class="date">2026.06</span><span class="badge b-act">활동</span><span class="t">2026 북중미 월드컵을 주제로 CHaT 루틴 활동 진행 — 스포츠로 만나는 CHaT 루틴</span></div>
-      <div class="news-item"><span class="date">예시 · 신간</span><span class="badge b-new">출간</span><span class="t">새 컬러링북 시리즈 출간 예정 안내</span></div>
-      <div class="news-item"><span class="date">예시 · 강의</span><span class="badge b-lec">강의</span><span class="t">지식샘터 CHaT 루틴 연수 일정 공개</span></div>
+      <div class="news-item"><span class="date">2027.01</span><span class="badge b-lec">연수</span><a class="t" href="https://www.kftaedu.or.kr/html/usr/lecture/lecture_view.asp?cflag=1&amp;idx=1359" target="_blank" rel="noopener">한국교총 동계 직무연수 「질문이 살아나는 교실, CHaT 루틴 5단계 실천 워크숍」 신청 오픈 — 1.20~21, 15시간·1학점 (마감 2027.01.04)</a></div>
+      <div class="news-item"><span class="date">2026.12</span><span class="badge b-act">발표</span><a class="t" href="https://www.thinkwise.co.kr/bbs/board.php?bo_table=notice&amp;wr_id=19498" target="_blank" rel="noopener">씽크와이즈 10주년 유저컨퍼런스 사례발표 — 12.12 한양대 백남학술정보관</a></div>
+      <div class="news-item"><span class="date">2026.09</span><span class="badge b-new">출간</span><a class="t" href="https://www.yes24.com/product/goods/198006913" target="_blank" rel="noopener">《CHaT 루틴 성경 컬러링북》 출간 및 디지털 색칠판 체험 공개 — 초등 저학년 / 3·4학년 / 고학년·성인판</a></div>
+      <div class="news-item"><span class="date">2026.07</span><span class="badge b-res">자료</span><a class="t" href="#record">《질문하는 인문학》 SERIES 1 독자 기록장 오픈 — 구글 설문으로 나의 기록을 남기고 사본 받기</a></div>
     </div>
-    <p class="note" style="margin-top:18px">※ 실제 소식으로 교체하여 운영하세요. (신간·강의 일정·활동지 업데이트·공지)</p>
   </div>
 </section>
 
@@ -1265,10 +1307,10 @@ function srTab(btn, panelId) {
     <h2 class="sec-title">CHaT와 함께하실 분을 기다립니다.</h2>
     <p class="sec-lead">강의 · 협업 · 출판, 어떤 이야기든 환영합니다.</p>
     <div class="contact-grid">
-      <div class="contact-item"><div class="ic" style="background:var(--orange-soft)">🎤</div><h4>강의 문의</h4><a href="#">연수·강연 신청</a></div>
-      <div class="contact-item"><div class="ic" style="background:var(--yellow-soft)">🤝</div><h4>협업 문의</h4><a href="#">프로젝트 제안</a></div>
-      <div class="contact-item"><div class="ic" style="background:var(--teal-soft)">📖</div><h4>출판 문의</h4><a href="#">집필·출간 논의</a></div>
-      <div class="contact-item"><div class="ic" style="background:var(--purple-soft)">✉️</div><h4>이메일</h4><a href="mailto:hello@chatroutine.kr">hello@chatroutine.kr</a></div>
+      <div class="contact-item"><div class="ic" style="background:var(--orange-soft)">🎤</div><h4>강의 문의</h4><a href="mailto:sunnyseacht@gmail.com">연수·강연 신청</a></div>
+      <div class="contact-item"><div class="ic" style="background:var(--yellow-soft)">🤝</div><h4>협업 문의</h4><a href="mailto:sunnyseacht@gmail.com">프로젝트 제안</a></div>
+      <div class="contact-item"><div class="ic" style="background:var(--teal-soft)">📖</div><h4>출판 문의</h4><a href="mailto:sunnyseacht@gmail.com">집필·출간 논의</a></div>
+      <div class="contact-item"><div class="ic" style="background:var(--purple-soft)">✉️</div><h4>이메일</h4><a href="mailto:sunnyseacht@gmail.com">sunnyseacht@gmail.com</a></div>
     </div>
   </div>
 </section>
@@ -1399,16 +1441,16 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 <script>
 (function(){
   var FAQ = [
-    { q:"CHaT가 뭐예요?", a:"CHaT는 <b>Chunk(청크)·Havruta(하브루타)·ThinkWise(씽크와이즈)</b>를 합친 융합 학습법이에요. 글을 의미 단위로 끊어 읽고(Chunk), 짝과 질문을 주고받으며 대화하고(Havruta), 생각을 마인드맵으로 정리하는(ThinkWise) 3단계 루틴입니다. 자세한 내용은 <a href='#about'>CHaT란 섹션</a>에서 볼 수 있어요." },
+    { q:"CHaT가 뭐예요?", a:"CHaT는 <b>Chunk(청크)·Havruta(하브루타)·ThinkWise(씽크와이즈)</b>를 합친 융합 학습법이에요. 글을 의미 단위로 끊어 읽고(Chunk), 짝과 질문을 주고받으며 대화하고(Havruta), 생각을 마인드맵으로 정리하고(ThinkWise), 돌아보고(Reflection), 삶으로 실천하는(Action) 5단계 루틴입니다. 자세한 내용은 <a href='#about'>CHaT란 섹션</a>에서 볼 수 있어요." },
     { q:"이선 선생님은 누구세요?", a:"경기도 문정중학교에서 38년째 가르치고 있는 중등영어 1급 정교사이자, CHaT 융합 학습법의 창안자예요. 브런치에서는 'Sunny Sea'라는 필명으로 글을 쓰고, 'LeeSunSunnyTV'라는 유튜브 채널도 운영하고 있어요." },
     { q:"독자 기록장이 뭐예요?", a:"책을 읽고 떠오른 질문과 생각을 CHaT 루틴에 따라 기록해 Google 설문으로 제출하는 참여 프로그램이에요. 제출하면 <b>작성한 기록의 사본을 자신의 이메일로 받을 수 있어요.</b> 독서 기록·수업 활동 기록·성장 포트폴리오로 활용하실 수 있습니다. <a href='#record'>독자 기록장 섹션</a>에서 책을 골라 참여해 보세요. (자동 운영되며 개별 첨삭·회신은 제공되지 않아요.)" },
-    { q:"CHaT 루틴 1기 신청은 어떻게 해요?", a:"1기는 영시(英詩)로 만나는 4주 자가진행 과정이고, 무료예요. <a href='#enroll'>과정·모집 섹션</a>에서 신청 버튼을 누르시면 돼요. (신청 폼은 곧 연결될 예정이에요!)" },
+    { q:"CHaT 루틴 1기 신청은 어떻게 해요?", a:"1기는 영시(英詩)로 만나는 4주 자가진행 과정이고, 무료예요. <a href='#enroll'>과정·모집 섹션</a>에서 신청 버튼을 누르시면 바로 참여하실 수 있어요." },
     { q:"책은 어디서 살 수 있어요?", a:"예스24·교보문고·알라딘에서 만나보실 수 있고, 영문판은 Amazon에도 있어요. <a href='#books'>도서 섹션</a>에서 책 표지를 누르면 바로 구매 페이지로 연결돼요." },
     { q:"학생인데 뭘 보면 좋을까요?", a:"<a href='#student'>학생 자료실</a>로 가보세요! 문법송, 인성교육송, 문법 강의, 청크스토리, 영어 명언 낭독, 다운로드 자료까지 6개 탭으로 정리되어 있어요." },
-    { q:"강의를 의뢰하고 싶어요", a:"좋아요! <a href='#lectures'>강의 섹션</a>에서 '강의 문의하기' 버튼을 눌러주시거나, 이메일 hello@chatroutine.kr 로 연락 주시면 일정과 형식을 맞춰 CHaT 루틴 연수를 설계해 드려요." },
+    { q:"강의를 의뢰하고 싶어요", a:"좋아요! <a href='#lectures'>강의 섹션</a>에서 '강의 문의하기' 버튼을 눌러주시거나, 이메일 sunnyseacht@gmail.com 로 연락 주시면 일정과 형식을 맞춰 CHaT 루틴 연수를 설계해 드려요." },
     { q:"SNS는 어디서 볼 수 있어요?", a:"<a href='#media'>미디어 허브 섹션</a>에 YouTube·Brunch·Blog·Litt.ly 링크가 모두 모여 있어요. 한 곳에서 다 둘러보실 수 있어요." },
     { q:"CHaT는 영어 말고 다른 과목에도 쓸 수 있나요?", a:"네! CHaT는 영어뿐 아니라 인문고전, 사회정서학습(SEL), SDGs, AI, 신앙, 스포츠까지 어디에나 적용 가능해요. <a href='#programs'>프로그램 섹션</a>에서 8가지 적용 분야를 볼 수 있어요." },
-    { q:"문의는 어떻게 하나요?", a:"이메일 <a href='mailto:hello@chatroutine.kr'>hello@chatroutine.kr</a> 로 연락 주시면 빠르게 답변 드릴게요." }
+    { q:"문의는 어떻게 하나요?", a:"이메일 <a href='mailto:sunnyseacht@gmail.com'>sunnyseacht@gmail.com</a> 로 연락 주시면 빠르게 답변 드릴게요." }
   ];
 
   var fab = document.getElementById('chbFab');
@@ -1463,14 +1505,6 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   closeBtn.addEventListener('click', function(){ panel.classList.remove('open'); });
 })();
 </script>
-
-<!-- ▼▼ Cloudflare Web Analytics (방문자 통계 · 메인) ▼▼
-     사용법: dash.cloudflare.com 가입 → Analytics & Logs → Web Analytics
-             → Add a site → chatroutine.kr → 발급된 토큰을 아래에 붙여넣고
-             이 줄 위의 <!-- 와 맨 아래 --> 를 지우세요.
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js"
-  data-cf-beacon='{"token": "여기에_본인_토큰_붙여넣기"}'></script>
-▲▲ Cloudflare Analytics 끝 ▲▲ -->
 
 </body>
 </html>
